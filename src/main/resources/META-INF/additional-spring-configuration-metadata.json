@@ -1,0 +1,9 @@
+{
+  "properties": [
+    {
+      "name": "app.documents.storage-path",
+      "type": "java.lang.String",
+      "description": "Ruta donde se almacenarán los documentos subidos. Debe ser una ruta absoluta en el sistema de archivos del servidor."
+    }
+  ]
+}
